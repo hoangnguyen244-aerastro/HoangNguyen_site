@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Hoang Nguyen — Game artist, technical artist and master's candidate in information systems and technology. Selected work, research and professional experience.">
+<meta name="theme-color" content="#111716"><title>Hoang Nguyen — Art, Graphics & Research</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+<div class="nav-inner">
+<a class="identity" href="#home" aria-label="Hoang Nguyen, home"><span class="monogram">HN<span>.</span></span><span class="idtext">HOANG<br>NGUYEN</span></a>
+<nav id="nav" aria-label="Main navigation">
+<a href="#work">Work</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#about">About</a>
+</nav>
+<a class="nav-contact" href="#contact">Get in touch</a>
+<button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span></button>
+</div>
+</header>
+<main id="main">
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="eyebrow"><span class="rule"></span> HOANG NGUYEN <span class="muted">/</span> NGUYỄN MINH HOÀNG</div>
+<h1>Art meets<br><em>computation.</em></h1>
+<p class="hero-lead">Game artist. Technical artist. Emerging researcher.</p>
+<p class="hero-description">Bridging over a decade of digital art practice with real-time graphics, data compression and computational research.</p>
+<div class="hero-actions"><a class="button primary" href="#work">Explore selected work</a><a class="button outline" href="#research">Explore research</a></div>
+<div class="hero-meta"><span>Game &amp; simulation industry since 2013</span><span class="dot"></span><span>Vietnam · Russia</span></div>
+</div>
+<div class="hero-visual">
+<div class="hero-img"><img src="assets/shaolin.webp" alt="Rendered 3D portrait of an elderly Shaolin character by Hoang Nguyen"></div>
+<div class="image-note"><span>CHARACTER STUDY</span><span>3D / TECHNICAL ART</span></div>
+<div class="fine-line"></div>
+<div class="hero-small"><img src="assets/vehicle2.webp" alt="A black Porsche vehicle visualization from Hoang Nguyen's portfolio"><div class="small-caption">Hard-surface visualization</div></div>
+</div>
+</section>
+<div class="career-strip" aria-label="Professional and academic affiliations">
+<span>SELECTED AFFILIATIONS</span><span class="brand-name">KOEI TECMO</span><span class="brand-name">CUBIC EGG</span><span class="brand-name gameloft">GAMELOFT</span><span class="brand-name university">SPbSUITD</span>
+</div>
+
+<section class="section work" id="work">
+<div class="section-header"><div><p class="eyebrow">PORTFOLIO</p><h2>Selected work</h2></div><p>From sculpted characters and production assets to real-time simulation and traditional painting. Original works from my portfolio.</p></div>
+<div class="filter-row" role="group" aria-label="Filter work">
+<button class="filter active" data-filter="all" aria-pressed="true">All work</button>
+<button class="filter" data-filter="model" aria-pressed="false">3D modeling</button>
+<button class="filter" data-filter="technical" aria-pressed="false">Technical art</button>
+<button class="filter" data-filter="fine" aria-pressed="false">Fine art</button>
+<span class="filter-count" id="count"></span>
+</div>
+<div class="work-grid" id="workGrid"></div>
+<div class="section-end"><a class="button outline" href="https://nguyenminhhoang240.wixsite.com/hoangnguyen" target="_blank" rel="noopener noreferrer">Full original portfolio</a></div>
+</section>
+
+<section class="research light" id="research">
+<div class="section">
+<div class="section-header"><div><p class="eyebrow">ACADEMIA &amp; R&amp;D</p><h2>Research into<br>the image itself.</h2></div><p>My academic direction is to understand how graphics data is represented, transformed and compressed — and how those ideas can solve practical problems in visual computing.</p></div>
+<article class="feature-research">
+<div class="research-info"><span class="tag">MASTER'S RESEARCH · ONGOING</span><h3>Adaptive Wavelet Preprocessing for BC7 Texture Compression</h3><p>Investigating when wavelet-based preprocessing and sparse predictive coding can improve the quality–rate trade-off of block-compressed textures, with BC7 fallback as a baseline-compatible path.</p>
+<div class="research-metrics"><div><strong>120</strong><small>textures in planned dataset</small></div><div><strong>6</strong><small>texture categories</small></div><div><strong>BC7</strong><small>reference codec</small></div></div>
+<div class="pills"><span>Wavelet</span><span>Sparse coding</span><span>Rate–distortion</span><span>PSNR / SSIM</span></div>
+<div class="inline-links"><a href="https://github.com/hoangnguyen244-aerastro/WaveletBC7-Texture-Compression" target="_blank" rel="noopener">Code repository</a><a href="https://github.com/hoangnguyen244-aerastro/WaveletBC7-Thesis-Research" target="_blank" rel="noopener">Research materials</a></div>
+</div>
+<div class="research-graphic" aria-label="Interactive illustrative Haar wavelet decomposition, not an experiment result">
+<div class="graphic-head"><span>2D HAAR WAVELET</span><span>Interactive illustration</span></div>
+<canvas id="wavelet" width="640" height="420" aria-label="Input texture and Haar wavelet subbands"></canvas>
+<div class="wave-controls"><label for="scale">Texture detail</label><input id="scale" type="range" min="1" max="9" value="4"><output id="scaleValue" for="scale">4</output></div>
+<p class="graphic-caption">A procedural input and its actual one-level Haar decomposition. This demonstration is illustrative, not measured thesis data.</p>
+</div>
+</article>
+
+<div class="publications">
+<div class="publication-heading"><h3>Publications &amp; recognition</h3><a href="https://orcid.org/0009-0002-3528-6072" target="_blank" rel="noopener" class="orcid"><span>iD</span> ORCID 0009-0002-3528-6072</a></div>
+<article class="publication-row"><div class="pub-date">AUG 2026<br><span>Conference paper</span></div><div><h4>Application of Data Compression Technologies in Modern 3D Graphics</h4><p class="russian">Применение технологий сжатия данных в современной трехмерной графике</p><p>Proceedings of the All-Russian Scientific Conference of Young Scientists with International Participation · Natural and Technical Sciences · Saint Petersburg State University of Industrial Technology and Design.</p><a href="https://orcid.org/0009-0002-3528-6072" target="_blank" rel="noopener">View ORCID record</a></div></article>
+<article class="publication-row"><div class="pub-date">APR 2026<br><span>First prize</span></div><div><h4>Decentralized Data Sharing Mechanism via Mobile Devices for Communication Infrastructure Resilience</h4><p>First prize for research and presentation at the All-Russian Research Young Scientists Conference — Young Science Innovation, recorded on ORCID.</p><a href="https://publish.sutd.ru/docs/content/promtechdes_ser_tech_2026_2.pdf" target="_blank" rel="noopener">Conference proceedings</a></div></article>
+</div>
+<div class="research-other"><h3>Technical projects</h3><div class="tech-links"><a href="https://github.com/hoangnguyen244-aerastro/Japanese-street-UE5" target="_blank" rel="noopener"><div><h4>Japanese Street / UE5</h4><p>Environment development, cinematic workflows and real-time optimization.</p></div><span>GitHub</span></a><a href="https://github.com/hoangnguyen244-aerastro/SQLite-Course" target="_blank" rel="noopener"><div><h4>SQLite information systems</h4><p>Database modeling, SQL and warehouse management coursework.</p></div><span>GitHub</span></a></div></div>
+</div>
+</section>
+
+<section class="section experience" id="experience">
+<div class="section-header"><div><p class="eyebrow">PROFESSIONAL BACKGROUND</p><h2>A path through<br>industry &amp; research.</h2></div><p>Game production, technical art, teaching and graduate study — each stage informs the next.</p></div>
+<div class="timeline">
+<article class="timeline-row"><div class="timeline-date">2025 – present</div><div class="timeline-role"><h3>Master's candidate</h3><p>Saint Petersburg State University of Industrial Technology and Design</p></div><div class="timeline-details"><p>Higher School of Printing and Media Technologies. Information Systems and Technology, digital technologies in media communication.</p><span class="tiny">Expected completion: June 2027 (ORCID)</span></div></article>
+<article class="timeline-row"><div class="timeline-date">Sep 2022 – present</div><div class="timeline-role"><h3>Freelance</h3><p>3D Modeler &amp; Technical Artist</p></div><div class="timeline-details"><p>Environment art, project coordination, UI, modeling and Unity shading. Also taught 3D at FPT Education, VTC Academy and Green Academy.</p><div class="pills"><span>E-Cosmo</span><span>Valorium</span><span>Nekoverse</span><span>Shibafriend</span></div></div></article>
+<article class="timeline-row"><div class="timeline-date">Sep 2021 – Nov 2022</div><div class="timeline-role"><h3>Gameloft SEA</h3><p>3D Technical Artist · HAN Studio</p></div><div class="timeline-details"><p>Vehicle model updates and scene modeling for Asphalt projects.</p><div class="pills"><span>Asphalt Xtreme</span><span>Asphalt 9 (NFT version)</span></div></div></article>
+<article class="timeline-row"><div class="timeline-date">Jun 2018 – Jun 2020</div><div class="timeline-role"><h3>Cubic Egg</h3><p>3D Artist</p></div><div class="timeline-details"><p>Modeling and Unity lighting for outsourced Square Enix projects.</p><div class="pills"><span>Last Idea</span><span>Spelunker Z</span></div></div></article>
+<article class="timeline-row"><div class="timeline-date">Oct 2017 – Jun 2018</div><div class="timeline-role"><h3>Koei Tecmo</h3><p>3D Character &amp; Environment Artist</p></div><div class="timeline-details"><p>Character, weapon and environment modeling for console projects.</p><div class="pills"><span>Fire Emblem</span><span>Dead or Alive</span><span>Dissidia Final Fantasy</span><span>Hyrule Warriors</span></div></div></article>
+<article class="timeline-row"><div class="timeline-date">2013 – 2017</div><div class="timeline-role"><h3>Early career</h3><p>Part-time mobile game artist</p></div><div class="timeline-details"><p>2D art internships and part-time work with LungeMine Studio, Gamemost JSC, MinhChau Corp and VC Corp.</p></div></article>
+<article class="timeline-row"><div class="timeline-date">2012 – 2017</div><div class="timeline-role"><h3>Bachelor of Graphic Design</h3><p>National University of Art Education, Vietnam</p></div><div class="timeline-details"><p>Formal training in visual art, graphic communication and foundational design principles.</p></div></article>
+</div>
+<div class="experience-note">Career history and project credits are based on my original portfolio; academic dates are based on my ORCID record.</div>
+</section>
+
+<section class="about light" id="about">
+<div class="section about-grid">
+<div class="portrait-wrap"><img src="assets/portrait.webp" alt="Portrait of Hoang Nguyen"><div class="portrait-caption"><span>HOANG NGUYEN</span><span>Vietnam · Russia</span></div></div>
+<div class="about-copy"><p class="eyebrow">ABOUT ME</p><h2>Artist by foundation.<br>Researcher by direction.</h2><p>I began in graphic design and spent over a decade in the game and simulation industry. Working with characters, environments, materials and real-time engines led me to a deeper question: how can we understand and improve the computational processes behind the images we create?</p><p>Today, I am pursuing graduate study in Information Systems and Technology, exploring the intersection of computer graphics, image processing, algorithms and practical production. I bring the perspective of an artist who has faced real production constraints and the curiosity of a researcher learning to formalize them.</p><div class="skills-panel"><div><h4>Art &amp; production</h4><p>Character modeling · Hard surface · Environment art · Concept · UI/UX · Painting</p></div><div><h4>Technical art</h4><p>Material &amp; shader workflows · Lighting · Real-time rendering · Optimization · Simulation scenes</p></div><div><h4>Research interests</h4><p>Computational graphics · Image processing · Data compression · Scientific visualization</p></div><div><h4>Tools</h4><p>Unreal Engine · Unity · Maya · 3ds Max · ZBrush · Substance 3D Painter · Photoshop · 3D Coat · CAD</p></div></div></div>
+</div>
+</section>
+<section class="section contact" id="contact"><div><p class="eyebrow">CONTACT</p><h2>Let's connect.</h2><p>For research collaboration, technical art, visualization and interdisciplinary projects.</p><a class="email" href="mailto:hoangnguyen.artist@gmail.com">hoangnguyen.artist@gmail.com</a></div><div class="contact-links"><a href="https://orcid.org/0009-0002-3528-6072" target="_blank" rel="noopener"><span>ORCID</span><small>Academic profile</small></a><a href="https://github.com/hoangnguyen244-aerastro" target="_blank" rel="noopener"><span>GitHub</span><small>Code and research</small></a><a href="https://www.linkedin.com/in/minh-hoang-nguyen-arts/" target="_blank" rel="noopener"><span>LinkedIn</span><small>Professional profile</small></a><a href="https://nguyenminhhoang240.wixsite.com/hoangnguyen" target="_blank" rel="noopener"><span>Original portfolio</span><small>Complete artwork archive</small></a></div></section>
+</main>
+<footer><span>© Hoang Nguyen · Art, graphics &amp; research</span><a href="#home">Back to top</a></footer>
+<dialog id="galleryDialog"><button class="close" type="button" id="closeDialog" aria-label="Close artwork">×</button><img id="dialogImage" src="assets/portrait.webp" alt=""><div class="dialog-copy"><p id="dialogCategory"></p><h3 id="dialogTitle"></h3><p id="dialogDescription"></p><a id="dialogLink" target="_blank" rel="noopener">View original portfolio</a></div></dialog>
+<script src="app.js"></script>
+</body></html>
